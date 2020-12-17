@@ -1,1 +1,1 @@
-Welcome to the wf_rsd-bot_v12 wiki!
+> Предыдущая версия [BOT ver. 11](https://github.com/sx007/wf_rsd-bot_v11) больше поддерживаться не будет.
